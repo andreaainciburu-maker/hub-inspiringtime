@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspiring Time | Agendas y métodos para organizarte sin agobios</title>
+<meta name="description" content="Guía gratis, curso, agenda digital y agendas de papel de Inspiring Time. Todo en un solo sitio.">
+<meta name="theme-color" content="#F6EFE5">
+<meta property="og:title" content="Inspiring Time">
+<meta property="og:description" content="Agendas y métodos para organizarte sin agobios.">
+<meta property="og:type" content="website">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="94f41e1d-ab42-4b1f-9b40-45da97b6b1aa"></script>
+<style>
+@font-face{font-family:"Unbounded";font-weight:600;font-style:normal;font-display:swap;src:url("unbounded-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:700;font-style:normal;font-display:swap;src:url("unbounded-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-weight:400;font-style:normal;font-display:swap;src:url("poppins-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-weight:500;font-style:normal;font-display:swap;src:url("poppins-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-weight:600;font-style:normal;font-display:swap;src:url("poppins-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Libre Baskerville";font-weight:400;font-style:italic;font-display:swap;src:url("libre-baskerville-latin-400-italic.woff2") format("woff2")}
+
+:root{
+  --bg:#F6EFE5;
+  --card:#FFFAF3;
+  --ink:#3E2B22;
+  --muted:#7A6457;
+  --line:#E4D6C5;
+  --accent:#A84B31;
+  --accent-ink:#FFFFFF;
+  --soft:#EFE1D0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.5;
+}
+.wrap{max-width:480px;margin:0 auto;padding:40px 20px 56px}
+
+header{text-align:center;margin-bottom:28px}
+.brand{
+  font-family:"Unbounded",system-ui,sans-serif;font-weight:700;
+  font-size:1.6rem;letter-spacing:-.01em;margin:0 0 8px;
+}
+.tagline{
+  font-family:"Libre Baskerville",Georgia,serif;font-style:italic;
+  color:var(--muted);margin:0;font-size:1rem;
+}
+
+.stack{display:flex;flex-direction:column;gap:14px}
+
+.btn{
+  display:block;text-decoration:none;color:var(--ink);
+  background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:16px 18px;transition:transform .12s ease,border-color .12s ease;
+}
+.btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.btn .t{display:block;font-weight:600}
+.btn .s{display:block;color:var(--muted);font-size:.875rem;margin-top:2px}
+
+.btn.primary{
+  background:var(--accent);border-color:var(--accent);color:var(--accent-ink);
+  padding:20px 20px;
+}
+.btn.primary .t{font-family:"Unbounded",system-ui,sans-serif;font-weight:600;font-size:1.05rem;line-height:1.3}
+.btn.primary .s{color:#FBE9DF;font-size:.9rem;margin-top:6px}
+.btn.primary:hover{background:#923F27;border-color:#923F27}
+
+details{
+  background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
+}
+details[open]{border-color:var(--accent)}
+summary{
+  list-style:none;cursor:pointer;padding:16px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary .t{display:block;font-weight:600}
+summary .s{display:block;color:var(--muted);font-size:.875rem;margin-top:2px}
+summary::after{
+  content:"+";flex:none;width:28px;height:28px;border-radius:50%;
+  background:var(--soft);color:var(--accent);font-weight:600;font-size:1.2rem;line-height:28px;text-align:center;
+}
+details[open] summary::after{content:"\2212"}
+.sub{display:flex;flex-direction:column;gap:8px;padding:0 14px 14px}
+.sub a{
+  display:flex;align-items:center;gap:12px;
+  text-decoration:none;color:var(--ink);background:var(--bg);
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 10px;font-size:.95rem;
+}
+.sub a span{flex:1}
+.sub a img{
+  flex:none;width:44px;height:auto;display:block;
+  border-radius:3px;box-shadow:0 0 0 1px var(--line),0 2px 4px rgba(62,43,34,.12);
+}
+.sub a:hover{border-color:var(--accent)}
+.sub a::after{content:"\2192";color:var(--accent)}
+
+.social{display:flex;justify-content:center;gap:26px;margin-top:30px}
+.social a{color:var(--muted);display:inline-flex;padding:6px;transition:color .15s}
+.social a:hover{color:var(--accent)}
+.social img{display:block;object-fit:contain}
+
+[hidden]{display:none!important}
+.sub a small{display:block;color:var(--muted);font-size:.78rem;line-height:1.35;margin-top:1px}
+
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1 class="brand">Inspiring Time</h1>
+    <p class="tagline">Agendas y métodos para organizarte sin agobios</p>
+  </header>
+
+  <nav class="stack" aria-label="Enlaces de Inspiring Time">
+
+    <a id="guia" class="btn primary" href="https://go.inspiringtime.com/guia" data-umami-event="click-guia">
+      <span class="t">Guía gratis para organizarte</span>
+      <span class="s">Descárgala en tu email</span>
+    </a>
+
+    <!-- CURSO OCULTO hasta enero: para volver a mostrarlo, quita la palabra "hidden" de la etiqueta de abajo. -->
+    <a id="curso" class="btn" href="https://go.inspiringtime.com/curso" data-umami-event="click-curso" hidden>
+      <span class="t">Curso de organización</span>
+      <span class="s">Monta tu sistema y mantenlo todo el año</span>
+    </a>
+
+    <details id="agenda-2027" open>
+      <summary data-umami-event="toggle-bloque" data-umami-event-bloque="agenda-2027">
+        <span><span class="t">Agenda 2027</span><span class="s">Digital y papel, de enero a diciembre</span></span>
+      </summary>
+      <div class="sub">
+        <a href="https://payhip.com/b/YnAj4" data-umami-event="click-agenda-digital" data-umami-event-anio="2027" data-umami-event-destino="payhip"><img src="digital-ipad.svg" alt="" width="100" height="142"><span>Agenda digital 2027<small>Con enlaces y marcadores · Payhip</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HT8ZKQFR?th=1" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-portada="rouge" data-umami-event-destino="amazon"><img src="2027-rayas-burgundy.jpg" alt="" width="100" height="142"><span>Rouge<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HT8SH4YS" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-portada="safari" data-umami-event-destino="amazon"><img src="2027-cebra.jpg" alt="" width="100" height="142"><span>Safari<small>Papel · Amazon</small></span></a>
+      </div>
+    </details>
+
+    <details id="agenda-2026-2027" open>
+      <summary data-umami-event="toggle-bloque" data-umami-event-bloque="agenda-2026-2027">
+        <span><span class="t">Agenda 2026-2027</span><span class="s">Digital y papel, de septiembre a agosto</span></span>
+      </summary>
+      <div class="sub">
+        <a href="https://payhip.com/b/5nwtQ" data-umami-event="click-agenda-digital" data-umami-event-anio="2026-2027" data-umami-event-destino="payhip"><img src="digital-ipad.svg" alt="" width="100" height="142"><span>Agenda digital 2026-2027<small>Con enlaces y marcadores · Payhip</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFGFW5VH" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="cherry" data-umami-event-destino="amazon"><img src="rayas-bordeaux.jpg" alt="" width="100" height="142" loading="lazy"><span>Cherry<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFGDFQV9" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="peonia" data-umami-event-destino="amazon"><img src="rayas-rosita.jpg" alt="" width="100" height="142" loading="lazy"><span>Peonía<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFGJTSFM" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="marron-topos" data-umami-event-destino="amazon"><img src="marron-topos.jpg" alt="" width="100" height="142" loading="lazy"><span>Marrón topos<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFG7VR2C" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="bosque" data-umami-event-destino="amazon"><img src="verde.jpg" alt="" width="100" height="142" loading="lazy"><span>Bosque<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFGMPVS6" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="bordeaux" data-umami-event-destino="amazon"><img src="bordeaux.jpg" alt="" width="100" height="142" loading="lazy"><span>Bordeaux<small>Papel · Amazon</small></span></a>
+        <a href="https://www.amazon.es/dp/B0HFGCB6M2" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="azul" data-umami-event-destino="amazon"><img src="azul.jpg" alt="" width="100" height="142" loading="lazy"><span>Azul<small>Papel · Amazon</small></span></a>
+      </div>
+    </details>
+
+    <details id="otros">
+      <summary data-umami-event="toggle-bloque" data-umami-event-bloque="otros">
+        <span><span class="t">Otros productos</span><span class="s">Bullet journal, diario de gratitud y más</span></span>
+      </summary>
+      <div class="sub">
+        <a href="https://www.amazon.es/dp/B0DP2YKY2L" data-umami-event="click-otros" data-umami-event-producto="bullet-journal" data-umami-event-destino="amazon"><img src="bullet.jpg" alt="" width="100" height="154" loading="lazy"><span>Bullet journal</span></a>
+        <a href="https://www.amazon.es/dp/B0CV3BVFY7" data-umami-event="click-otros" data-umami-event-producto="diario-gratitud" data-umami-event-destino="amazon"><img src="gratitud.jpg" alt="" width="100" height="154" loading="lazy"><span>Diario de gratitud</span></a>
+        <a href="https://www.amazon.es/dp/B0CQJBH5G6" data-umami-event="click-otros" data-umami-event-producto="mapas-mentales" data-umami-event-destino="amazon"><img src="mapas-mentales.jpg" alt="" width="100" height="143" loading="lazy"><span>Cuaderno de mapas mentales</span></a>
+      </div>
+    </details>
+
+  </nav>
+
+  <div class="social">
+    <a href="https://www.instagram.com/inspiringtimeee/" data-umami-event="click-social" data-umami-event-red="instagram" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+    <a href="https://www.tiktok.com/@inspiringtimeee" data-umami-event="click-social" data-umami-event-red="tiktok" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    <a href="https://www.amazon.es/stores/Inspiring-Time/author/B0CSXQYS48" data-umami-event="click-social" data-umami-event-red="tienda-amazon" aria-label="Tienda en Amazon" title="Tienda en Amazon"><img src="amazon.png" alt="" width="26" height="26"></a>
+  </div>
+</main>
+</body>
+</html>
