@@ -102,6 +102,8 @@ details[open] summary::after{content:"\2212"}
 .social img{display:block;object-fit:contain}
 
 [hidden]{display:none!important}
+.sub a.lang-jump{display:block;background:none;border:0;padding:0 4px 4px;text-align:center;font-size:.85rem;color:var(--muted);text-decoration:underline}
+.sub a.lang-jump::after{content:none}
 .sub a small{display:block;color:var(--muted);font-size:.78rem;line-height:1.35;margin-top:1px}
 
 a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
@@ -125,7 +127,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
 
     <a id="vision" class="btn primary" href="https://vision.inspiringtime.com/?utm_source=hub" data-umami-event="click-vision-board">
       <span class="t">Vision board 2027</span>
-      <span class="s">Kit imprimible · Oferta hasta el 25 de diciembre</span>
+      <span class="s">Kit imprimible</span>
     </a>
 
     <details id="agenda-2027" open>
@@ -133,6 +135,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
         <span><span class="t">Agenda 2027</span><span class="s">Digital y papel, de enero a diciembre</span></span>
       </summary>
       <div class="sub">
+        <a class="lang-jump" href="#idiomas" onclick="var d=document.getElementById('idiomas');d.open=true;d.scrollIntoView({behavior:'smooth'});return false"><span lang="en">Also in English 🇬🇧</span> · <span lang="it">Anche in italiano 🇮🇹</span></a>
         <a href="https://payhip.com/b/YnAj4" data-umami-event="click-agenda-digital" data-umami-event-anio="2027" data-umami-event-destino="payhip"><img src="digital-ipad.svg" alt="" width="100" height="142"><span>Agenda digital 2027<small>Con enlaces y marcadores · Payhip</small></span></a>
         <a href="https://www.amazon.es/dp/B0HW1J43QX" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-portada="cherry" data-umami-event-destino="amazon"><img src="2027-cherry.jpg" alt="" width="100" height="142"><span>Cherry<small>Papel · Amazon</small></span></a>
         <a href="https://www.amazon.es/dp/B0HT8SH4YS" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-portada="safari" data-umami-event-destino="amazon"><img src="2027-cebra.jpg" alt="" width="100" height="142"><span>Safari<small>Papel · Amazon</small></span></a>
@@ -148,7 +151,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
       <span class="s">Descárgala en tu email</span>
     </a>
 
-    <details id="agenda-2026-2027" open>
+    <details id="agenda-2026-2027">
       <summary data-umami-event="toggle-bloque" data-umami-event-bloque="agenda-2026-2027">
         <span><span class="t">Agenda 2026-2027</span><span class="s">Digital y papel, de septiembre a agosto</span></span>
       </summary>
@@ -160,6 +163,18 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
         <a href="https://www.amazon.es/dp/B0HFG7VR2C" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="bosque" data-umami-event-destino="amazon"><img src="verde.jpg" alt="" width="100" height="142" loading="lazy"><span>Bosque<small>Papel · Amazon</small></span></a>
         <a href="https://www.amazon.es/dp/B0HFGMPVS6" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="bordeaux" data-umami-event-destino="amazon"><img src="bordeaux.jpg" alt="" width="100" height="142" loading="lazy"><span>Bordeaux<small>Papel · Amazon</small></span></a>
         <a href="https://www.amazon.es/dp/B0HFGCB6M2" data-umami-event="click-agenda-papel" data-umami-event-anio="2026-2027" data-umami-event-portada="azul" data-umami-event-destino="amazon"><img src="azul.jpg" alt="" width="100" height="142" loading="lazy"><span>Azul<small>Papel · Amazon</small></span></a>
+      </div>
+    </details>
+
+    <details id="idiomas">
+      <summary data-umami-event="toggle-bloque" data-umami-event-bloque="idiomas">
+        <span><span class="t">2027 Planner · Agenda 2027</span><span class="s">English · Italiano</span></span>
+      </summary>
+      <div class="sub">
+        <a href="https://payhip.com/b/7KyeP" lang="en" data-umami-event="click-agenda-digital" data-umami-event-anio="2027" data-umami-event-idioma="en" data-umami-event-destino="payhip"><img src="digital-ipad.svg" alt="" width="100" height="142" loading="lazy"><span>2027 Digital Planner 🇬🇧<small>For iPad · Payhip</small></span></a>
+        <a href="https://www.amazon.com/dp/B0HY3ZCVSG" lang="en" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-idioma="en" data-umami-event-destino="amazon"><img src="2027-cherry.jpg" alt="" width="100" height="142" loading="lazy"><span>2027 Paper Planner 🇬🇧<small>Paperback · Amazon</small></span></a>
+        <a href="https://payhip.com/b/USR7u" lang="it" data-umami-event="click-agenda-digital" data-umami-event-anio="2027" data-umami-event-idioma="it" data-umami-event-destino="payhip"><img src="digital-ipad.svg" alt="" width="100" height="142" loading="lazy"><span>Agenda digitale 2027 🇮🇹<small>Per iPad · Payhip</small></span></a>
+        <a href="https://www.amazon.it/dp/B0HY3SNTX2" lang="it" data-umami-event="click-agenda-papel" data-umami-event-anio="2027" data-umami-event-idioma="it" data-umami-event-destino="amazon"><img src="2027-cherry.jpg" alt="" width="100" height="142" loading="lazy"><span>Agenda 2027 cartacea 🇮🇹<small>Copertina flessibile · Amazon</small></span></a>
       </div>
     </details>
 
